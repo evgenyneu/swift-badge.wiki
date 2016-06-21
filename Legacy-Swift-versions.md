@@ -6,5 +6,7 @@ Use the following setup instructions for the previous versions of the library if
 
 Simply add [SwiftBadge.swift](https://github.com/marketplacer/swift-badge/blob/1.0.0/swift-badge/SwiftBadge.swift) file to your project.
 
+Please note that the class is named `SwiftBadge` in Swift 2.2 version.
+
 
 
