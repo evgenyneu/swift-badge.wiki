@@ -7,7 +7,7 @@ Use the following setup instructions for the previous versions of the library if
 
 *Library version / git tag:* 2.0.11
 
-* *File*: [SwiftBadge.swift](https://github.com/marketplacer/swift-badge/blob/2.0.11/swift-badge/SwiftBadge.swift)
+* *File*: [BadgeSwift.swift](https://github.com/marketplacer/swift-badge/blob/2.0.11/BadgeSwift/BadgeSwift.swift)
 * *Carthage*: `github "marketplacer/swift-badge" ~> 2.0`
 * *CocoaPods*: `pod 'BadgeSwift', '~> 2.0'`
 
