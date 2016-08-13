@@ -7,9 +7,9 @@ Use the following setup instructions for the previous versions of the library if
 
 *Library version / git tag:* 2.0.11
 
-* *File*: [MoaDistrib.swift](https://github.com/evgenyneu/moa/blob/2.0.11/Distrib/MoaDistrib.swift)
-* *Carthage*: `github "evgenyneu/moa" ~> 2.0`
-* *CocoaPods*: `pod 'moa', '~> 2.0'`
+* *File*: [SwiftBadge.swift](https://github.com/marketplacer/swift-badge/blob/2.0.11/swift-badge/SwiftBadge.swift)
+* *Carthage*: `github "marketplacer/swift-badge" ~> 2.0`
+* *CocoaPods*: `pod 'BadgeSwift', '~> 2.0'`
 
 ## Swift 2.2
 
